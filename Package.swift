@@ -17,7 +17,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ContoursAI_SDK",
-            url: "https://github.com/Contour-Document-Imaging/contours-ai-example/releases/download/1.17.5/ContoursAI_SDK_1.17.5.xcframework.zip",
+            url: "https://github.com/Contour-Document-Imaging/contours-ai-example/releases/download/1.18.2/ContoursAI_SDK_1.18.2.xcframework.zip",
             checksum: "8ed49074ca95c3fc74532c2b6ae676d09f391a0835a84c2e682cfaa58c63a472"),
     ]
 )
